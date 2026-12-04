@@ -11,3 +11,8 @@ The five default labels: needs-triage, needs-info, ready-for-agent, ready-for-hu
 ### Domain docs
 
 Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+
+## Pull requests
+
+- Always write PR bodies with the `pr` skill (Summary / Evidence / Merge Danger template). Load it before every `gh pr create` or `gh pr edit --body-file`.
+- "Push" means push the branch **and** open a PR (or refresh the existing PR's body to match the current diff).
