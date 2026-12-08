@@ -19,10 +19,11 @@ Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/ag
 
 ## Knowledge base
 
-This project's source material is the marketing PDFs in the repo root, digested under `knowledge/`. Both are gitignored (paid course content; the repo is public), so they exist only on this machine.
+The marketing source material (Entrepreneurs Circle PDFs and their digests) now lives in the private hub, `~/Herd/orchid-hq`, gitignored there too. It is paid course content and this repo is public: never copy any of it here.
 
-@knowledge/INDEX.md
+@~/Herd/orchid-hq/knowledge/INDEX.md
 
+- Digest links in the index are relative to `~/Herd/orchid-hq/knowledge/`.
 - Before any marketing, copy, offer, pricing, follow-up or planning task, pick the relevant digests from the index above and read them in full. Use the source's own frameworks and vocabulary.
-- For exact wording, numbers or detail a digest doesn't hold, grep `knowledge/raw/<slug>.txt`; don't read raw files whole.
-- New sources: follow "Adding a source" in the index and `knowledge/_FORMAT.md`.
+- For exact wording, numbers or detail a digest doesn't hold, grep `~/Herd/orchid-hq/knowledge/raw/<slug>.txt`; don't read raw files whole.
+- New sources: add them in the hub, following "Adding a source" in the index and `knowledge/_FORMAT.md`.
