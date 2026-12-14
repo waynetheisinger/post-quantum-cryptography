@@ -4,9 +4,7 @@ Useful tools and plain-English content about post-quantum encryption, given in e
 
 ## Language
 
-**Business buyer**:
-A UK organisation of roughly 10 to 250 staff whose website or web app matters to its revenue or operations, with someone in-house responsible for it but no in-house development team. Shared with Digital Orchid's glossary, where it is defined.
-_Avoid_: Small business, SME, customer (on its own)
+Lead-magnet terms only. The shared business terms, including **business buyer** and **handover**, live in `~/Herd/orchid-hq/GLOSSARY.md` (private); read that first.
 
 **Lead magnet**:
 Something useful given away in exchange for contact details: a tool, a guide or a checklist. It starts the conversation; it never sells.
@@ -27,7 +25,3 @@ _Avoid_: Lead, prospect, contact
 **Follow-up**:
 The ongoing useful emails and other contact sent to subscribers, mostly not selling, until they are ready or ask us to stop.
 _Avoid_: Drip, nurture campaign, newsletter
-
-**Handover**:
-The moment a subscriber asks for help and becomes an enquiry for Digital Orchid.
-_Avoid_: Conversion, close, sale
